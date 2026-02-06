@@ -35,7 +35,6 @@ def count():
 ######################################################################
 @app.route("/picture", methods=["GET"])
 def get_pictures():
-
     """Return all pictures in the data list"""
     # Return the data list as a JSON response with a 200 OK status
     return jsonify(data), 200
